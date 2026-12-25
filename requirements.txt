@@ -1,0 +1,9 @@
+sdv>=1.17
+sdmetrics
+lightgbm
+xgboost
+scikit-learn
+shap
+scipy
+pandas
+numpy
